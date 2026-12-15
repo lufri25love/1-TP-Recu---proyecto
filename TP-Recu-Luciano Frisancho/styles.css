@@ -1,0 +1,538 @@
+:root {
+    --fondo-body: #dcd0ee;
+    --fondo-pagina: #f2ecfa;
+    --fondo-panel: #e5d9f3;
+    --fondo-tarjeta: #e6daf4;
+    --fondo-header: #c9b5e5;
+
+    --borde-suave: #cbb8e5;
+    --borde-footer: #b49bd6;
+    --borde-header: #7650a5;
+
+    --morado-titulo: #58377e;
+    --morado-boton: #7650a5;
+    --morado-boton-hover: #9874cf;
+    --morado-hover: #7544b8;
+
+    --texto-body: #30243f;
+    --texto-parrafo: #51435f;
+    --texto-nav: #392751;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--fondo-body);
+    font-family: 'Nunito', Arial, sans-serif;
+    color: var(--texto-body);
+}
+
+.pagina {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+    background-color: var(--fondo-pagina);
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 15px 25px;
+    background-color: var(--fondo-header);
+    border-bottom: 3px solid var(--borde-header);
+}
+
+header img {
+    width: 50px;
+    height: 45px;
+    object-fit: contain;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--texto-nav);
+    font-size: 14px;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--morado-hover);
+}
+
+main {
+    padding: 35px 40px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 25px;
+    background-color: var(--fondo-header);
+    border-top: 2px solid var(--borde-footer);
+}
+
+footer p {
+    margin: 0;
+    text-align: center;
+    color: var(--texto-nav);
+    font-weight: 700;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--morado-titulo);
+    font-size: 34px;
+    font-weight: 700;
+}
+
+h2 {
+    margin: 30px 0 20px;
+    font-family: 'Playfair Display', serif;
+    color: var(--morado-titulo);
+    font-size: 26px;
+    font-weight: 700;
+    text-align: center;
+}
+
+p {
+    margin: 15px 0 20px;
+    font-size: 15px;
+    color: var(--texto-parrafo);
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.presentacion {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 20px;
+    background-color: var(--fondo-panel);
+    border: 1px solid var(--borde-suave);
+    border-radius: 12px;
+}
+
+.presentacion img {
+    width: 40%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.presentacion div {
+    flex: 1;
+}
+
+.presentacion h2 {
+    margin-top: 0;
+}
+
+.banner {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.banner:hover {
+    transform: scale(1.01);
+}
+
+.seccion-carrusel {
+    margin-top: 45px;
+}
+
+.carrusel {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.ventana {
+    width: 100%;
+    overflow: hidden;
+}
+
+.contenedor {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.5s ease;
+}
+
+.tarjeta {
+    min-width: calc((100% - 40px) / 3);
+    background-color: var(--fondo-tarjeta);
+    border: 1px solid var(--borde-suave);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(87, 64, 128, 0.2);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.tarjeta h3 {
+    padding: 12px 10px 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--morado-titulo);
+}
+
+.tarjeta p {
+    padding: 0 10px 10px;
+    font-size: 13px;
+}
+
+.flecha {
+    flex-shrink: 0;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--morado-boton);
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.flecha:hover {
+    background-color: var(--morado-boton-hover);
+    transform: scale(1.08);
+}
+
+.seccion-imagen {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: var(--fondo-panel);
+    border: 1px solid var(--borde-suave);
+    border-radius: 12px;
+}
+
+.seccion-imagen .texto {
+    flex: 1;
+    min-width: 0;
+}
+
+.seccion-imagen h2 {
+    margin: 0 0 15px;
+}
+
+.seccion-imagen p {
+    margin: 10px 0;
+    line-height: 1.8;
+}
+
+.seccion-imagen img {
+    width: 38%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.seccion-imagen img:hover {
+    transform: scale(1.03);
+}
+
+.introduccion-personajes {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.introduccion-personajes h1 {
+    margin-bottom: 15px;
+}
+
+.introduccion-personajes p {
+    line-height: 1.8;
+    text-align: left;
+}
+
+.juegos-personajes h2 {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.grid-personajes {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding: 10px;
+}
+
+.grid-personajes a {
+    display: block;
+}
+
+.grid-personajes img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.grid-personajes img:hover {
+    transform: scale(1.05);
+}
+
+.titulo-catalogo {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.catalogo-touhou {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px 15px;
+    padding: 10px;
+}
+
+.tarjeta-personaje {
+    text-align: center;
+}
+
+.tarjeta-personaje img {
+    width: 100%;
+    height: 165px;
+    object-fit: contain;
+    border-radius: 6px;
+    transition: transform 0.3s;
+}
+
+.tarjeta-personaje h3 {
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.tarjeta-personaje p {
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.cultura-seccion img {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    max-height: 340px;
+    margin: 25px auto 0;
+    object-fit: contain;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.cultura-seccion img:hover {
+    transform: scale(1.02);
+}
+
+.perfil-reimu {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 20px 0 40px;
+}
+
+.perfil-reimu img {
+    width: 35%;
+    height: 300px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.informacion-reimu {
+    flex: 1;
+}
+
+.informacion-reimu h1 {
+    margin-bottom: 15px;
+}
+
+.informacion-reimu p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.datos-reimu,
+.habilidades-reimu {
+    margin: 30px 0;
+}
+
+.datos-reimu h2,
+.habilidades-reimu h2 {
+    margin-bottom: 15px;
+}
+
+.datos-reimu table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.datos-reimu th,
+.datos-reimu td {
+    padding: 12px;
+    border: 1px solid var(--borde-suave);
+    text-align: left;
+}
+
+.datos-reimu th {
+    background-color: var(--fondo-panel);
+}
+
+.habilidades-reimu ul {
+    padding-left: 25px;
+    line-height: 2;
+}
+
+@media (max-width: 900px) {
+
+    .pagina {
+        width: 95%;
+    }
+
+    main {
+        padding: 25px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .presentacion img {
+        width: 40%;
+        height: 200px;
+    }
+
+    .seccion-imagen img {
+        width: 40%;
+        height: 200px;
+    }
+
+    .tarjeta {
+        min-width: calc((100% - 20px) / 2);
+    }
+
+    .grid-personajes,
+    .catalogo-touhou {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .pagina {
+        width: 100%;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    main {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .presentacion {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .presentacion img {
+        width: 100%;
+        height: auto;
+    }
+
+    .seccion-imagen {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .seccion-imagen .texto {
+        width: 100%;
+    }
+
+    .seccion-imagen img {
+        width: 100%;
+        height: auto;
+    }
+
+    .tarjeta {
+        min-width: 100%;
+    }
+
+    .flecha {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+
+    .grid-personajes,
+    .catalogo-touhou {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .perfil-reimu {
+        flex-direction: column;
+    }
+
+    .perfil-reimu img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .cultura-seccion img {
+        max-height: 240px;
+    }
+
+}

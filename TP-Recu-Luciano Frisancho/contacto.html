@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Opiniones y sugerencias</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="pagina">
+
+        <main class="formulario-contacto">
+
+            <h1>¡Danos tu opinión!</h1>
+
+            <p>
+                Tu opinión nos ayuda a mejorar nuestra página.
+                Podés dejarnos tus comentarios o sugerencias.
+            </p>
+
+            <form action="#" method="post">
+
+                <label>Nombre:</label>
+                <input type="text" name="nombre" placeholder="Escribí tu nombre" required>
+
+                <label>Correo electrónico:</label>
+                <input type="email" name="correo" placeholder="ejemplo@gmail.com" required>
+
+                <label>¿Qué te pareció la página?</label>
+                <select name="opinion" required>
+                    <option value="">Seleccioná una opción</option>
+                    <option value="excelente">Excelente</option>
+                    <option value="buena">Buena</option>
+                    <option value="regular">Regular</option>
+                    <option value="mala">Mala</option>
+                </select>
+
+                <label>Opinión o sugerencia:</label>
+                <textarea name="mensaje" rows="5" placeholder="Escribí tu comentario..." required></textarea>
+
+                <button type="submit">Enviar opinión</button>
+
+            </form>
+
+            <a href="inicio.html">Volver al inicio</a>
+
+        </main>
+
+    </div>
+    <footer>
+        <p>© 2026 proyecto  .Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
